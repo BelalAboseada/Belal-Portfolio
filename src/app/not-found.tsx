@@ -122,7 +122,7 @@ export default function NotFound() {
         ref={bottomRef}
         className="absolute bottom-6 left-1/2 z-20 -translate-x-1/2 font-fancy text-xs uppercase tracking-widest text-flax-smoke-700"
       >
-        belalaboseada.vercel.app
+        belalaboseada.tech
       </p>
     </div>
   );
