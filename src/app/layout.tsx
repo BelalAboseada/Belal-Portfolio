@@ -4,7 +4,7 @@ import 'lenis/dist/lenis.css';
 import { LenisProvider } from './LenisProvider';
 import { ServiceWorkerRegistration } from '@/components/common/ServiceWorkerRegistration';
 
-const siteUrl = 'https://belalaboseada.vercel.app';
+const siteUrl = 'https://www.belalaboseada.tech';
 const title = 'Belal Aboseada - Web Developer & Tech Content Creator';
 const description =
   'Portfolio of Belal Aboseada, a Web Developer & Tech Content Creator.';
